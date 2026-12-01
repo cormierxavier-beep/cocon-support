@@ -67,36 +67,105 @@
     color: #8a8a8a;
     font-weight: normal;
   }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92em; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6dcd8; vertical-align: top; }
+  th { color: #632929; }
 </style>
 </head>
 <body>
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="updated">Dernière mise à jour : septembre 2026 — Application Cocon</p>
+  <p class="updated">Dernière mise à jour : décembre 2026 — Application Cocon</p>
 
   <div class="card">
-    <h2>Quelles données sont collectées</h2>
+    <h2>Qui est responsable de vos données</h2>
+    <p>L'application Cocon est éditée par <strong>XC App Studio</strong>. Contact pour toute question sur vos données : <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a>.</p>
+    <p>Cocon s'adresse aux personnes âgées d'au moins <strong>18 ans</strong>.</p>
+
+    <h2>Ce que Cocon enregistre sur nos serveurs</h2>
+    <p>Pour fonctionner, Cocon enregistre des informations sur des serveurs. Certaines sont <strong>chiffrées de bout en bout</strong> : elles sont chiffrées sur votre appareil avant l'envoi (AES-256-GCM) et seuls vous et votre partenaire pouvez les lire. D'autres sont <strong>lisibles par l'éditeur</strong>, parce que le service en a besoin pour fonctionner. Voici la liste exacte.</p>
+
+    <h3>Chiffré de bout en bout (illisible pour nous)</h3>
     <ul>
-      <li><strong>Adresse email</strong>, via la connexion Google Sign-In, pour identifier votre compte et le relier à celui de votre partenaire.</li>
-      <li><strong>Un jeton technique de notification</strong> (FCM token), utilisé uniquement pour vous envoyer les notifications push de l'application.</li>
-      <li><strong>Le contenu que vous partagez avec votre partenaire</strong> : messages, souvenirs, réponses aux jeux, ainsi que les <strong>photos</strong> envoyées dans le chat, les souvenirs et les jeux photo.</li>
+      <li>Les messages (Murmure et « Entre nous ») et les messages vocaux ;</li>
+      <li>Toutes les photos et tous les fichiers audio envoyés (chat, souvenirs, jeux photo, envies) ;</li>
+      <li>Le titre et la description de vos envies et de vos activités, et le titre des événements du calendrier ;</li>
+      <li>Le « petit mot » de la page d'accueil ;</li>
+      <li>Le contenu des jeux : questions et réponses du Quiz, du Même mot et des Cartes à thème ; le message de la Photo à gratter ; le message et le gage du Photo-puzzle ; les questions du Photo-quiz ; la question, la bonne réponse et les photos de Devine !.</li>
     </ul>
-    <p>Ce contenu — texte comme photos — est <strong>chiffré de bout en bout (AES-256-GCM)</strong> directement sur votre appareil avant tout envoi vers nos serveurs (Firebase). La clé de chiffrement ne quitte jamais vos appareils et ne transite jamais vers nos serveurs en clair. Concrètement, <strong>même l'éditeur de l'application n'a pas la capacité technique de lire vos messages, souvenirs ou photos.</strong></p>
 
-    <h2>Authentification biométrique</h2>
-    <p>Si vous activez le verrouillage de l'application par Face ID ou empreinte digitale, cette vérification est effectuée <strong>entièrement par le système d'exploitation de votre appareil</strong> (iOS ou Android). Vos données biométriques ne sont à aucun moment transmises, transférées ou stockées par l'application Cocon ou par ses serveurs.</p>
+    <h3>Lisible par l'éditeur sur le serveur</h3>
+    <ul>
+      <li><strong>Le titre et la description de vos souvenirs</strong> (seule la photo d'un souvenir est chiffrée) ;</li>
+      <li>La réponse donnée par la personne qui devine dans Devine !, et le résultat de la partie ;</li>
+      <li>Les résultats finaux du Photo-quiz (réponses choisies, niveau de flou) ;</li>
+      <li>Votre <strong>adresse e-mail</strong> (compte Google) et votre <strong>prénom</strong>, ainsi que le prénom de votre partenaire dans votre couple ;</li>
+      <li>Le <strong>jeton de notification</strong> de votre appareil ;</li>
+      <li>Votre <strong>statut Premium</strong> (actif ou non, date d'expiration) ;</li>
+      <li>Des informations de fonctionnement : dates, auteur et destinataire d'un message ou d'une partie, accusés de lecture, réactions, statuts, catégories, récurrence des événements, nom et taille des fichiers, dates de création et de dernière connexion ;</li>
+      <li>Les invitations de couple : uniquement des empreintes techniques du code (jamais le code ni la clé du couple), supprimées automatiquement.</li>
+    </ul>
+    <p>Concrètement : <strong>nous ne pouvons pas lire</strong> vos messages, vos photos, vos vocaux ni le contenu de vos jeux, mais nous pouvons lire les informations de la deuxième liste.</p>
 
-    <h2>Comment ces données sont utilisées</h2>
-    <p>Les données collectées servent exclusivement au fonctionnement de l'application : authentification, synchronisation du contenu entre les deux membres du couple, et envoi des notifications. Elles ne sont <strong>ni revendues, ni partagées avec des tiers</strong>, ni utilisées à des fins publicitaires.</p>
+    <h3>Ce qui reste uniquement sur votre appareil</h3>
+    <ul>
+      <li>Votre <strong>journal Miroir</strong> et votre <strong>radar émotionnel</strong> (jamais envoyés à nos serveurs) ;</li>
+      <li>Votre <strong>code de protection</strong> à 4 chiffres et la réponse à sa question secrète (conservés sous forme d'empreinte) ;</li>
+      <li>La photo de votre <strong>médaillon</strong> ;</li>
+      <li>La <strong>clé de chiffrement de votre couple</strong>, rangée dans le coffre sécurisé du téléphone ; elle ne quitte jamais vos appareils en clair. Si vous la perdez, votre partenaire peut vous en générer un code de récupération.</li>
+    </ul>
+
+    <h3>Authentification biométrique</h3>
+    <p>Si vous activez Face ID ou l'empreinte digitale, la vérification est faite <strong>entièrement par le système</strong> de votre téléphone. Aucune donnée biométrique n'est transmise ni stockée par Cocon.</p>
+
+    <h2>Autorisations demandées</h2>
+    <p>Appareil photo (prendre une photo, scanner un QR code d'invitation), micro (messages vocaux), photothèque (choisir des photos), notifications. Chaque autorisation est facultative et se gère dans les réglages de votre téléphone.</p>
+
+    <h2>À quoi servent ces données</h2>
+    <p>Uniquement au fonctionnement de Cocon : vous connecter, relier votre compte à celui de votre partenaire, synchroniser votre contenu, envoyer des notifications (leur texte est générique, par exemple « Nouveau message » : il ne contient jamais le contenu de vos messages) et gérer votre abonnement. Cocon <strong>ne contient ni publicité, ni outil de statistiques, ni outil d'analyse de plantage</strong>. Vos données ne sont pas vendues.</p>
+
+    <h2>Qui reçoit des données (prestataires)</h2>
+    <table>
+      <tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th></tr>
+      <tr><td>Google — Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Cloud Messaging)</td><td>Hébergement, connexion, notifications</td><td>Tout ce qui est décrit plus haut (le contenu chiffré l'est avant l'envoi)</td></tr>
+      <tr><td>Google — connexion Google</td><td>Authentification</td><td>Adresse e-mail et identifiant du compte Google</td></tr>
+      <tr><td>RevenueCat</td><td>Gestion des abonnements Premium</td><td>Identifiant de votre compte Cocon, informations d'achat transmises par la boutique</td></tr>
+      <tr><td>Google Play / Apple App Store</td><td>Paiement des achats</td><td>Gérées par la boutique : Cocon n'a jamais accès à vos moyens de paiement</td></tr>
+    </table>
+    <p>Aucun autre tiers ne reçoit vos données.</p>
 
     <h2>Où sont hébergées les données</h2>
-    <p>Les données sont hébergées sur l'infrastructure Google Firebase (Cloud Firestore et Cloud Storage), au sein de l'Union européenne.</p>
+    <p>Les bases de données (Cloud Firestore), les fichiers (Cloud Storage) et les fonctions serveur de Cocon sont hébergés dans la région <strong>europe-west1 (Belgique)</strong>, au sein de l'Union européenne. Certains prestataires (Google pour la connexion et les notifications, RevenueCat) peuvent traiter des données en dehors de l'Union européenne, notamment aux États-Unis ; ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou cadre de protection des données UE–États-Unis) mises en place par ces prestataires.</p>
 
-    <h2>Suppression de vos données</h2>
-    <p>Vous pouvez supprimer votre compte et l'ensemble du contenu associé directement depuis l'application, dans les Réglages. Cette action est définitive. Pour toute assistance dans cette démarche, vous pouvez également nous contacter par email.</p>
+    <h2>Combien de temps vos données sont conservées</h2>
+    <ul>
+      <li><strong>Votre contenu de couple</strong> (messages, souvenirs, photos, jeux…) est conservé tant que le couple existe, jusqu'à ce que vous le supprimiez, que votre partenaire quitte le couple ou que l'un de vous supprime son compte (voir ci-dessous). Un message peut être supprimé par son auteur tant qu'il n'a pas été lu.</li>
+      <li><strong>Photos des jeux archivés</strong> : supprimées automatiquement du serveur <strong>30 jours</strong> après la création de la partie, une fois la partie archivée (nettoyage quotidien).</li>
+      <li><strong>Fichiers supprimés</strong> : un fichier supprimé est effacé immédiatement de l'application, puis conservé <strong>7 jours</strong> de plus dans une corbeille technique du stockage avant son effacement définitif.</li>
+      <li><strong>Invitations de couple</strong> : valables 24 heures ; les codes de récupération de clé, 15 minutes. Elles sont supprimées automatiquement peu après.</li>
+      <li><strong>Profil</strong> (e-mail, prénom, jeton de notification, statut Premium) : conservé tant que votre compte existe. Le jeton de notification est retiré du serveur quand vous vous déconnectez.</li>
+      <li><strong>Données d'achat</strong> chez RevenueCat et les boutiques : selon leurs propres durées de conservation.</li>
+    </ul>
+
+    <h2 id="suppression">Supprimer votre compte et vos données</h2>
+    <p><strong>Dans l'application :</strong> Réglages → « Zone dangereuse » → « Supprimer mon compte ». Vous devez confirmer votre identité avec Google, puis taper « SUPPRIMER ». Sont alors supprimés :</p>
+    <ul>
+      <li>toutes les données partagées du couple — messages, souvenirs, photos, vocaux, envies, calendrier, parties — <strong>y compris chez votre partenaire</strong>, qui ne les retrouvera pas ;</li>
+      <li>votre profil (e-mail, prénom, jeton de notification) et votre compte de connexion ;</li>
+      <li>les données locales de votre appareil (journal Miroir, radar, code de protection, clé de couple).</li>
+    </ul>
+    <p>Si vous souhaitez seulement vous séparer de votre partenaire en gardant votre compte, utilisez « Quitter le couple » : cela efface aussi les données partagées du couple.</p>
+    <p><strong>Important : supprimer votre compte ne résilie pas votre abonnement Premium.</strong> Il continue d'être facturé tant que vous ne l'avez pas résilié dans Google Play ou dans l'App Store.</p>
+    <p><strong>Sans accès à l'application :</strong> écrivez à <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a> depuis l'adresse e-mail de votre compte Google, en indiquant « Suppression de compte Cocon ». Voir aussi la <a href="suppression-compte.html">page dédiée à la suppression de compte</a>.</p>
+
+    <h2>Vos droits</h2>
+    <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Certains s'exercent directement dans l'application (modifier votre prénom, supprimer un message, exporter votre journal Miroir, supprimer votre compte) ; pour les autres, écrivez à <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a>. Vous pouvez aussi introduire une réclamation auprès de la <a href="https://www.cnil.fr">CNIL</a>.</p>
+
+    <h2>Modifications de cette politique</h2>
+    <p>En cas de changement important, la date de mise à jour ci-dessus est modifiée et, si nécessaire, l'application vous en informe.</p>
 
     <h2>Contact</h2>
-    <p>Pour toute question relative à cette politique de confidentialité ou à vos données personnelles : <a href="mailto:x.appstudio@gmail.com">x.appstudio@gmail.com</a></p>
+    <p>Pour toute question relative à cette politique ou à vos données personnelles : <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a></p>
   </div>
 
   <footer>
