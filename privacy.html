@@ -80,7 +80,7 @@
   <div class="card">
     <h2>Qui est responsable de vos données</h2>
     <p>L'application Cocon est éditée par <strong>XC App Studio</strong>. Contact pour toute question sur vos données : <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a>.</p>
-    <p>Cocon s'adresse aux personnes âgées d'au moins <strong>18 ans</strong>.</p>
+    <p>Cocon s'adresse aux personnes âgées d'au moins <strong>16 ans</strong>.</p>
 
     <h2>Ce que Cocon enregistre sur nos serveurs</h2>
     <p>Pour fonctionner, Cocon enregistre des informations sur des serveurs. Certaines sont <strong>chiffrées de bout en bout</strong> : elles sont chiffrées sur votre appareil avant l'envoi (AES-256-GCM) et seuls vous et votre partenaire pouvez les lire. D'autres sont <strong>lisibles par l'éditeur</strong>, parce que le service en a besoin pour fonctionner. Voici la liste exacte.</p>
@@ -129,13 +129,19 @@
       <tr><th>Prestataire</th><th>Rôle</th><th>Données concernées</th></tr>
       <tr><td>Google — Firebase (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Cloud Messaging)</td><td>Hébergement, connexion, notifications</td><td>Tout ce qui est décrit plus haut (le contenu chiffré l'est avant l'envoi)</td></tr>
       <tr><td>Google — connexion Google</td><td>Authentification</td><td>Adresse e-mail et identifiant du compte Google</td></tr>
-      <tr><td>RevenueCat</td><td>Gestion des abonnements Premium</td><td>Identifiant de votre compte Cocon, informations d'achat transmises par la boutique</td></tr>
+      <tr><td>RevenueCat</td><td>Gestion des abonnements Premium</td><td>Identifiant de votre compte Cocon, informations d'achat transmises par la boutique. Données stockées aux États-Unis (voir « Où sont hébergées les données »)</td></tr>
       <tr><td>Google Play / Apple App Store</td><td>Paiement des achats</td><td>Gérées par la boutique : Cocon n'a jamais accès à vos moyens de paiement</td></tr>
     </table>
-    <p>Aucun autre tiers ne reçoit vos données.</p>
+    <p>Ces prestataires font eux-mêmes appel à des sous-traitants (par exemple Amazon Web Services pour RevenueCat) ; leurs listes sont publiques : <a href="https://www.revenuecat.com/subprocessors">RevenueCat</a> et <a href="https://firebase.google.com/terms/subprocessors">Firebase</a>. Aucun autre tiers ne reçoit vos données.</p>
 
     <h2>Où sont hébergées les données</h2>
-    <p>Les bases de données (Cloud Firestore), les fichiers (Cloud Storage) et les fonctions serveur de Cocon sont hébergés dans la région <strong>europe-west1 (Belgique)</strong>, au sein de l'Union européenne. Certains prestataires (Google pour la connexion et les notifications, RevenueCat) peuvent traiter des données en dehors de l'Union européenne, notamment aux États-Unis ; ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou cadre de protection des données UE–États-Unis) mises en place par ces prestataires.</p>
+    <p>Les bases de données (Cloud Firestore), les fichiers (Cloud Storage) et les fonctions serveur de Cocon sont hébergés dans la région <strong>europe-west1 (Belgique)</strong>, au sein de l'Union européenne. Certains traitements ont lieu <strong>hors de l'Union européenne</strong> :</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> (connexion) fonctionne exclusivement depuis des centres de données situés aux <strong>États-Unis</strong> ; Google conserve les adresses IP de connexion quelques semaines.</li>
+      <li><strong>Firebase Cloud Messaging</strong> (notifications) s'exécute sur l'infrastructure mondiale de Google et peut traiter des données dans n'importe quel pays où Google dispose de centres de données.</li>
+      <li><strong>RevenueCat</strong> (abonnements) stocke les données sur Amazon Web Services <strong>aux États-Unis</strong>, quelle que soit votre localisation.</li>
+    </ul>
+    <p>Ces transferts sont encadrés : Google LLC est certifiée au cadre de protection des données UE–États-Unis (Data Privacy Framework), avec les clauses contractuelles types comme solution de repli ; RevenueCat s'appuie sur les clauses contractuelles types de la Commission européenne (décision 2021/914) prévues dans son accord de traitement des données.</p>
 
     <h2>Combien de temps vos données sont conservées</h2>
     <ul>
@@ -144,7 +150,7 @@
       <li><strong>Fichiers supprimés</strong> : un fichier supprimé est effacé immédiatement de l'application, puis conservé <strong>7 jours</strong> de plus dans une corbeille technique du stockage avant son effacement définitif.</li>
       <li><strong>Invitations de couple</strong> : valables 24 heures ; les codes de récupération de clé, 15 minutes. Elles sont supprimées automatiquement peu après.</li>
       <li><strong>Profil</strong> (e-mail, prénom, jeton de notification, statut Premium) : conservé tant que votre compte existe. Le jeton de notification est retiré du serveur quand vous vous déconnectez.</li>
-      <li><strong>Données d'achat</strong> chez RevenueCat et les boutiques : selon leurs propres durées de conservation.</li>
+      <li><strong>Données d'achat</strong> chez RevenueCat et les boutiques : selon leurs propres durées de conservation (RevenueCat indique, dans sa propre politique, conserver ses données pendant la durée du compte puis six ans). Pour demander l'effacement de ces données, écrivez-nous : nous transmettons la demande à RevenueCat.</li>
     </ul>
 
     <h2 id="suppression">Supprimer votre compte et vos données</h2>
@@ -156,7 +162,7 @@
     </ul>
     <p>Si vous souhaitez seulement vous séparer de votre partenaire en gardant votre compte, utilisez « Quitter le couple » : cela efface aussi les données partagées du couple.</p>
     <p><strong>Important : supprimer votre compte ne résilie pas votre abonnement Premium.</strong> Il continue d'être facturé tant que vous ne l'avez pas résilié dans Google Play ou dans l'App Store.</p>
-    <p><strong>Sans accès à l'application :</strong> écrivez à <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a> depuis l'adresse e-mail de votre compte Google, en indiquant « Suppression de compte Cocon ». Voir aussi la <a href="suppression-compte.html">page dédiée à la suppression de compte</a>.</p>
+    <p><strong>Sans accès à l'application :</strong> écrivez à <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a> depuis l'adresse e-mail de votre compte Google, en indiquant « Suppression de compte Cocon ». Nous traitons la demande <strong>dans un délai maximum d'un mois</strong>. Voir aussi la <a href="suppression-compte.html">page dédiée à la suppression de compte</a>.</p>
 
     <h2>Vos droits</h2>
     <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Certains s'exercent directement dans l'application (modifier votre prénom, supprimer un message, exporter votre journal Miroir, supprimer votre compte) ; pour les autres, écrivez à <a href="mailto:xc.appstudio@gmail.com">xc.appstudio@gmail.com</a>. Vous pouvez aussi introduire une réclamation auprès de la <a href="https://www.cnil.fr">CNIL</a>.</p>
